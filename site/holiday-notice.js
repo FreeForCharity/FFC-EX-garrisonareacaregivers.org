@@ -1,4 +1,7 @@
 (() => {
+  const expiresAt = Date.parse('2026-12-26T00:00:00-06:00');
+  if (Date.now() >= expiresAt) return;
+
   const notice = document.createElement('aside');
   notice.setAttribute('aria-label', 'Holiday closure notice');
   notice.className = 'holiday-notice';
@@ -60,5 +63,11 @@
   document.head.append(style);
   notice.append(message, dismiss);
   document.body.append(notice);
+  const expiryCheck = setInterval(() => {
+    if (Date.now() >= expiresAt) {
+      notice.remove();
+      clearInterval(expiryCheck);
+    }
+  }, 1000);
 })();
 
