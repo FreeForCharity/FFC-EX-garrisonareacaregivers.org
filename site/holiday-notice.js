@@ -8,7 +8,7 @@
 
   const message = document.createElement('p');
   message.textContent =
-    'The Food Shelf will be closed December 24 and 25 for Christmas Eve and Christmas Day.';
+    'The Thrift Store will be closed December 24 and 25 for Christmas Eve and Christmas Day.';
 
   const dismiss = document.createElement('button');
   dismiss.type = 'button';
