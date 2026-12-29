@@ -1,5 +1,5 @@
 (() => {
-  const expiresAt = Date.parse('2026-12-26T00:00:00-06:00');
+  const expiresAt = Date.parse('2027-01-02T00:00:00-06:00');
   if (Date.now() >= expiresAt) return;
 
   const notice = document.createElement('aside');
@@ -8,7 +8,7 @@
 
   const message = document.createElement('p');
   message.textContent =
-    'The Thrift Store will be closed December 24 and 25 for Christmas Eve and Christmas Day.';
+    'The Thrift Store will be closed January 1 for New Year\u2019s Day.';
 
   const dismiss = document.createElement('button');
   dismiss.type = 'button';
